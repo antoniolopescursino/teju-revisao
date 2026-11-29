@@ -1,0 +1,1 @@
+(function(){document.querySelectorAll("[data-cfg]").forEach(function(e){var k=e.getAttribute("data-cfg");e.textContent=k==="painel"?"Painel do "+CFG_ASSESSOR:k==="nomeC"?CFG_ASSESSOR_C:e.textContent})})();
